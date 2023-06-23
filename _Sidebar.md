@@ -9,3 +9,4 @@
 * [DNS](https://github.com/Luciogp/Servidor-Linux/wiki/DNS)
 * [FTP](https://github.com/Luciogp/Servidor-Linux/wiki/FTP)
 * [Samba](https://github.com/Luciogp/Servidor-Linux/wiki/Samba)
+* [DHCP](https://github.com/Luciogp/Servidor-Linux/wiki/DHCP)
