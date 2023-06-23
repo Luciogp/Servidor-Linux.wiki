@@ -8,3 +8,4 @@
 * [MySQL e PHP](https://github.com/Luciogp/Servidor-Linux/wiki/MySQL-e-PHP)
 * [DNS](https://github.com/Luciogp/Servidor-Linux/wiki/DNS)
 * [FTP](https://github.com/Luciogp/Servidor-Linux/wiki/FTP)
+* [Samba](https://github.com/Luciogp/Servidor-Linux/wiki/Samba)
