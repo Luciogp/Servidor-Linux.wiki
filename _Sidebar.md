@@ -6,3 +6,4 @@
 * [Serviço SSH](https://github.com/Luciogp/Servidor-Linux/wiki/Servi%C3%A7o-SSH)
 * [Servidor Web Apache](https://github.com/Luciogp/Servidor-Linux/wiki/Servidor-Web-Apache)
 * [MySQL e PHP](https://github.com/Luciogp/Servidor-Linux/wiki/MySQL-e-PHP)
+* [DNS](https://github.com/Luciogp/Servidor-Linux/wiki/DNS)
